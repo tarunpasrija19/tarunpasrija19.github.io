@@ -21,16 +21,16 @@
 // The first block below is the top of the page.
 
 Name: Tarun Pasrija
-Title: Security Analyst
-Fields: IAM, Cloud, Security Operations and Risk Intelligence
-Tagline: I stop attackers at the sign-in.
+Title: Cybersecurity Analyst
+Fields: Identity and Access Management (IAM) | Cloud Security | Risk Intelligence
+Tagline: I investigate sign-in failures and review who has access.
 Location: Hyderabad, India
 Email: Tarunpasrija19@gmail.com
 LinkedIn: https://linkedin.com/in/tarun-pasrija
 GitHub: https://github.com/tarunpasrija19
 Credly: https://credly.com/users/tarun-pasrija
 Intro: Security analyst working across identity and access, cloud security and risk intelligence. I fix access issues with developers and vendors, and research threats to people, travel and business continuity.
-Closing: For my full resume, a role or a question about any of this work, send me a message.
+Closing: Contact me about IAM, cloud security or any of the projects here.
 
 # Recruiter brief
 Layout: brief
@@ -45,7 +45,7 @@ Menu: none
 Layout: about
 Menu: none
 Command: cat ~/profile.json
-I'm a security analyst with 3.5+ years of professional experience, including 2.5 years in cybersecurity at Wipro Technologies protecting access for two Fortune 500 companies.
+I'm a security analyst with 3.5+ years of professional experience, including 2.5 years in identity and access management at Wipro Technologies protecting access for two Fortune 500 companies.
 My daily work is identity: single sign-on, multi-factor authentication, access reviews and privileged accounts. I read the logs, find where an access request really failed, and work with developers and vendors until it is fixed.
 Outside client work I build security labs and write open-source intelligence assessments on threats to people, travel and business continuity. Earlier project and client management roles taught me to explain findings to people who don't work in security.
 
@@ -201,12 +201,13 @@ Where: Zehaava
 When: May 2023 – Aug 2023
 - Simplified reporting in Excel and Microsoft 365. Promoted to Project Manager within three months.
 
-## Independent security practice
-Brief: Website security testing, CTF challenges and open-source intelligence tools.
+## Independent security research
+Brief: Studied credential exposure through open-source research and practiced web security in labs.
 Tags: Web security testing, CTF, OSINT, Windows
 Where: Self-directed
 When: Jun 2022 – May 2023
-- Built security skills through website security testing, capture-the-flag (CTF) challenges, open-source intelligence tools and dark web searches.
+- Investigated reports of exposed credentials using open-source intelligence (OSINT). Compared source reliability and assessed the potential impact on accounts.
+- Practiced website security testing and completed capture-the-flag exercises.
 - Diagnosed and repaired Windows faults, including blue screen errors, on my own machines.
 
 
@@ -215,7 +216,7 @@ Layout: skills
 Command: cat skills.json
 Tags: Okta, SailPoint, CyberArk, Entra ID, Active Directory, LDAP, SAML 2.0, OIDC, OAuth 2.0, MFA, SSO, RBAC, AWS IAM, Google Cloud, Linux, Windows Server, Splunk, Sentinel, QRadar, Wireshark, Nessus, Burp Suite, MITRE ATT&CK, OSINT, Python, SQL, Java, Postman, ServiceNow, Jira, Travel risk, Zero Trust
 
-## Identity and access
+## Identity and access operations
 Okta Identity Engine, Universal Directory, Lifecycle Management, SailPoint IdentityIQ, Oracle Identity Manager, CyberArk PAM, Active Directory, LDAP, Microsoft Entra ID, SSO, adaptive MFA, RBAC, segregation of duties, joiner-mover-leaver, just-in-time provisioning
 
 ## Federation and APIs
@@ -224,13 +225,13 @@ SAML 2.0, OpenID Connect, OAuth 2.0, authorization servers, scopes and claims, O
 ## Security operations
 SIEM alert triage, log analysis, incident response and escalation, SOC workflows, runbooks, MITRE ATT&CK
 
-## Familiar with
+## Tools I am familiar with
 Splunk, Microsoft Sentinel, IBM QRadar, Wireshark, tcpdump, Nessus, Qualys, Burp Suite, Veracode, AppScan
 
-## Risk and intelligence
+## Independent risk and intelligence research
 Open-source intelligence, horizon scanning, geopolitical risk, travel risk, physical security threat assessment, structured analytic techniques, source grading, confidence levels, early-warning indicators, business continuity
 
-## Cloud and systems
+## Cloud labs and systems
 AWS IAM, Google Cloud IAM, Linux, Windows Server, Oracle WebLogic, Apache
 
 ## Development and automation
@@ -242,6 +243,44 @@ ServiceNow, BMC Remedy, Jira, Smartsheet, Microsoft 365, Slack
 ## Learning and exploring
 SailPoint Identity Security Cloud, SCIM, web services and JDBC connectors, Ping Identity, OneLogin, Cisco Duo, BeyondTrust, Oracle Access Manager
 
+
+# Timeline
+Layout: list
+Menu: timeline
+Command: git log --reverse
+Eight projects from 2021 to 2026. Dates show when I did the original work or study. The public reconstructions use fictional records.
+
+## Web application vulnerability assessment
+When: May – Jun 2021
+Link: View on GitHub | https://github.com/tarunpasrija19/web-app-security-review
+
+## Credential exposure and OSINT research
+When: Jun 2022 – May 2023
+Link: View on GitHub | https://github.com/tarunpasrija19/credential-exposure-osint
+
+## Enterprise project delivery
+When: Aug 2023 – Feb 2024
+Link: View on GitHub | https://github.com/tarunpasrija19/enterprise-project-delivery
+
+## Identity threat detection and incident response
+When: Jan – Jul 2024
+Link: View on GitHub | https://github.com/tarunpasrija19/threat-detection
+
+## Identity governance and privileged access
+When: Dec 2024 – Apr 2025
+Link: View on GitHub | https://github.com/tarunpasrija19/identity-governance-pam
+
+## Cloud identity federation and Zero Trust
+When: Mar – Aug 2026
+Link: View on GitHub | https://github.com/tarunpasrija19/multi-cloud-zero-trust
+
+## Gulf security and travel risk
+When: Dec 2026
+Link: View on GitHub | https://github.com/tarunpasrija19/gulf-travel-risk
+
+## Identity exposure and AI-assisted impersonation
+When: Dec 2026
+Link: View on GitHub | https://github.com/tarunpasrija19/identity-impersonation-risk
 
 # Security labs
 Layout: cards
@@ -293,7 +332,7 @@ Link: View on GitHub | https://github.com/tarunpasrija19/web-app-security-review
 Layout: cards
 Menu: intel
 Command: cat ~/intel/briefs
-Three work samples for decision-makers. The regional assessment and traveller brief share a source register. All journeys and employee cases are simulated.
+Four work samples for decision-makers. The regional assessment and traveller brief share a source register. All journeys and employee cases are simulated.
 
 ## Gulf security and business continuity
 Icon: globe
@@ -324,6 +363,28 @@ Six fictional cases distinguish a reported data exposure, a disputed request and
 - Proposed a 30-day pilot for independent verification and escalation, with measures for coverage and response time.
 Link: View on GitHub | https://github.com/tarunpasrija19/identity-impersonation-risk
 
+
+## Credential exposure and OSINT research
+Icon: key
+Tags: OSINT, Source grading, Identity security
+When: Jun 2022 – May 2023
+Two articles can repeat the same claim. I investigated how source quality changes the decision to verify an exposure, start account recovery or escalate a confirmed incident.
+- The public reconstruction uses six fictional cases and four tests. No real credentials are collected.
+Link: View on GitHub | https://github.com/tarunpasrija19/credential-exposure-osint
+
+# Professional case studies
+Layout: cards
+Menu: none
+Command: cat ~/work/delivery
+
+## Enterprise project delivery
+Icon: code
+When: Aug 2023 – Feb 2024
+Tags: Zehaava, Jira, Smartsheet, Project management
+At Zehaava I coordinated 8–12 people across three client projects and five internal initiatives. The case study shows how a single delayed approval can block several teams.
+- Explore a fictional milestone tracker, responsibility matrix, risk register and weekly report.
+- Five automated tests check the example tracker. No internal records are published.
+Link: View on GitHub | https://github.com/tarunpasrija19/enterprise-project-delivery
 
 # Live threat watch
 Layout: threats

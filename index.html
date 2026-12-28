@@ -135,6 +135,15 @@ dialog .head{position:sticky;top:0;background:var(--deep);z-index:1}.dbody{paddi
 html{scroll-behavior:smooth}.tick div{animation:t 90s linear infinite}.tick:hover div{animation-play-state:paused}@keyframes t{to{transform:translateX(-50%)}}.dot,.logo::before{animation:p 2.4s infinite}@keyframes p{0%{box-shadow:0 0 0 0 #34d27b88}70%,100%{box-shadow:0 0 0 9px #34d27b00}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.tick{overflow-x:auto}}
 @media print{body::before,body>:not(dialog){display:none!important}body{background:#fff}dialog{position:static;width:auto!important;max-height:none;border:0;overflow:visible}dialog .head{display:none}dialog,dialog *{background:#fff!important;color:#111!important}.dbody{padding:0}#brief h3{margin:12px 0 4px}#brief li,#brief p{font-size:10.5pt;line-height:1.4}.bj{margin-top:6px}@page{margin:14mm}}
+
+:root{--dim:#a5b1c3}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
+#timeline .line>div{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#timeline .line{align-items:center}
+#timeline .line .row{margin-top:0!important}
+#timeline .line .btn{min-height:40px}
+@media(max-width:640px){#timeline .line{gap:10px}#timeline .line>div{display:contents}#timeline .line .when{grid-row:1}}
+@media(max-width:1430px) and (min-width:1241px){#menu a{padding-inline:5px;font-size:12px}}
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('wait0');setTimeout(()=>document.documentElement.classList.remove('wait0'),4000)}</script>
 </head>
@@ -151,7 +160,7 @@ html{scroll-behavior:smooth}.tick div{animation:t 90s linear infinite}.tick:hove
  <h1 id="name">Tarun <b>Pasrija</b></h1>
  <p class="role"><span id="title">Security Analyst</span>. <span id="tagline"></span></p>
  <p class="fields" id="fields"></p>
- <div class="row"><a class="btn hot solid" href="#contact">Contact me</a><button class="btn amb" data-brief>30-second recruiter brief</button><a class="btn ice" href="#experience">See my work</a></div>
+ <div class="row"><a class="btn hot solid" href="#contact">Contact me</a><button class="btn amb" data-brief>30-second recruiter brief</button><a class="btn ice" href="#experience">See my work</a><a class="btn ice" href="#timeline">Project timeline</a><a class="btn hot" href="Tarun_Pasrija_Security_Analyst_Public.pdf" download>Download résumé (PDF)</a></div>
  <div class="row links" id="links"></div>
 </div><button class="again" id="again">Replay</button></header>
 <main id="main"><noscript><div class="wrap fail">This page needs JavaScript. You can reach me at Tarunpasrija19@gmail.com.</div></noscript></main>
@@ -533,7 +542,7 @@ const show=({top:t,secs})=>{
   $('skin').onclick=()=>{k=(k+1)%3;try{localStorage.skin=skins[k]}catch{}dress();toast('Theme: '+['Crimson','Cyan','Onion'][k])};
 
   const job=(n,sub)=>`<div class="bj"><div><strong>${esc(n.title)}${n.where?', '+esc(n.where):''}</strong><span class="when">${esc(n.when)}</span></div>${n.brief?`<p>${esc(n.brief)}</p>`:''}${sub||''}</div>`;
-  $('bb').innerHTML=`<h2>${esc(name)}</h2><p>${esc([t.title,t.location].filter(Boolean).join(' | '))}<br>${esc([mail,...L.map(x=>x[1].replace(/^https?:\/\//,''))].filter(Boolean).join(' | '))}</p>`+of('brief').map(s=>`<h3>Summary</h3>${pts(s.list)}`).join('')+`<h3>Experience</h3>${items('jobs').map(n=>job(n,n.parts.filter(x=>x.brief).length?pts(n.parts.filter(x=>x.brief).map(x=>`${x.title.split(':')[0]}: ${x.brief}`)):'')).join('')}<h3>Certifications</h3>${pts(items('certs').map(n=>n.title+(n.when?', '+n.when:'')))}<h3>Selected projects</h3><ul>${['threat-detection','multi-cloud-zero-trust','gulf-travel-risk'].map(slug=>items('cards').find(n=>n.links.some(([,url])=>url.endsWith('/'+slug)))).filter(Boolean).map(n=>`<li><a href="${esc(n.links[0][1])}">${esc(n.title)}</a></li>`).join('')}</ul><p><a href="https://github.com/tarunpasrija19/tarunpasrija19.github.io#security-projects">All seven work samples on GitHub</a></p>`+(of('skills')[0]?`<h3>Core skills</h3><p>${esc(csv(of('skills')[0].tags).join(', '))}</p>`:'');
+  $('bb').innerHTML=`<h2>${esc(name)}</h2><p>${esc([t.title,t.location].filter(Boolean).join(' | '))}<br>${esc([mail,...L.map(x=>x[1].replace(/^https?:\/\//,''))].filter(Boolean).join(' | '))}</p>`+of('brief').map(s=>`<h3>Summary</h3>${pts(s.list)}`).join('')+`<h3>Experience</h3>${items('jobs').map(n=>job(n,n.parts.filter(x=>x.brief).length?pts(n.parts.filter(x=>x.brief).map(x=>`${x.title.split(':')[0]}: ${x.brief}`)):'')).join('')}<h3>Certifications</h3>${pts(items('certs').map(n=>n.title+(n.when?', '+n.when:'')))}<h3>Selected projects</h3><ul>${['identity-governance-pam','threat-detection','multi-cloud-zero-trust','gulf-travel-risk'].map(slug=>items('cards').find(n=>n.links.some(([,url])=>url.endsWith('/'+slug)))).filter(Boolean).map(n=>`<li><a href="${esc(n.links[0][1])}">${esc(n.title)}</a></li>`).join('')}</ul><p><a href="https://github.com/tarunpasrija19/tarunpasrija19.github.io#security-projects">Explore all eight projects on GitHub</a></p>`+(of('skills')[0]?`<h3>Core skills</h3><p>${esc(csv(of('skills')[0].tags).join(', '))}</p>`:'');
 
   // ---------- console ----------
   const log=$('log'),say=(x,c)=>{const e=document.createElement('p');if(c)e.className=c;e.textContent=x;log.append(e);log.scrollTop=log.scrollHeight};
