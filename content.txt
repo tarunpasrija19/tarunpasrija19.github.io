@@ -256,6 +256,8 @@ When: Jan 2024 – Jul 2024
 - Built SIEM rules for four scenarios: impossible travel, brute force, privilege escalation and compromised credentials.
 - Used changes in sign-in location to flag travel patterns that needed review.
 - Wrote an investigation runbook for each scenario and automated containment of the affected test accounts.
+The December 2026 GitHub replay covers four identity scenarios and two logging controls. Containment runs on simulated targets.
+Link: View on GitHub | https://github.com/tarunpasrija19/threat-detection
 
 ## Multi-cloud security and Zero Trust
 Icon: cloud
@@ -264,6 +266,8 @@ When: Mar 2026 – Aug 2026
 - Configured federated sign-on across Microsoft Entra ID, AWS IAM and Google Cloud IAM.
 - Assigned role-based permissions to users and workload identities, and restricted privileged access.
 - Enabled audit logging in the cloud accounts.
+The December 2026 GitHub lab models federated access and tests 15 decisions offline. It includes example configurations for three providers.
+Link: View on GitHub | https://github.com/tarunpasrija19/multi-cloud-zero-trust
 
 ## Identity governance and privileged access
 Icon: key
@@ -297,6 +301,8 @@ When: Dec 2026
 - Distinguished a regional aviation warning from a confirmed route closure, and identified the route restrictions that would trigger a reassessment.
 - Flagged the missing itinerary and traveler roster as limits on any assessment of individual exposure.
 - Recommended route checks for essential travel and alternatives for discretionary trips, with a 30-day review of traveler contact rates and time from warning to action.
+The GitHub exercise compares three 90-day scenarios using 12 graded public references and 270 simulated daily decisions.
+Link: View on GitHub | https://github.com/tarunpasrija19/gulf-travel-risk
 
 ## Dubai transit brief and early warning
 Icon: plane
@@ -306,6 +312,8 @@ When: Dec 2026
 - Identified when a missed connection could change entry requirements, and what to verify before departure.
 - Set thresholds for five early-warning indicators.
 - Proposed that a travel security team locate affected travelers and review alternative routes when a booked flight is canceled.
+A simulated India–Dubai–US transit brief sets five escalation thresholds and assigns each response to an owner.
+Link: Read brief on GitHub | https://github.com/tarunpasrija19/gulf-travel-risk/blob/main/transit-brief.md
 
 ## Identity exposure and AI-assisted impersonation
 Icon: user
