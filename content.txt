@@ -1,0 +1,503 @@
+// THIS IS THE ONLY FILE YOU NEED TO EDIT.
+//
+// How it works
+//   # Heading      starts a new section (it also appears in the menu by itself)
+//   ## Heading     starts a new job, project, certificate or skill group
+//   ### Heading    starts a smaller part inside a job
+//   - text         makes a bullet point
+//   When:          the date
+//   Where:         the company, school or issuer
+//   Tags:          small labels, separated by commas
+//   Link:          a button, written as   Link: Words to show | https://address
+//   Icon:          the picture on a card: shield, cloud, key, bug, globe, plane, user or code
+//   Menu:          a short name for the menu (write  Menu: none  to leave it out)
+//   Command:       the small terminal line above a section title
+//   Brief:         one line for the 30-second recruiter brief (jobs, and parts of jobs)
+//   Layout:        how a section looks: about, skills, jobs, cards, certs, badges or list.
+//                  siege, threats and brief are special parts of the page.
+//   // text        a private note to yourself. It is not shown on the page, but anyone
+//                  can open this file, so never write anything secret here.
+//
+// The first block below is the top of the page.
+
+Name: Tarun Pasrija
+Title: Security Analyst
+Fields: IAM, Cloud, Security Operations and Risk Intelligence
+Tagline: I stop attackers at the sign-in.
+Location: Hyderabad, India
+Email: Tarunpasrija19@gmail.com
+LinkedIn: https://linkedin.com/in/tarun-pasrija
+GitHub: https://github.com/tarunpasrija19
+Credly: https://credly.com/users/tarun-pasrija
+Intro: Security analyst working across identity and access, cloud security and risk intelligence. I fix access issues with developers and vendors, and research threats to people, travel and business continuity.
+Closing: For my full resume, a role or a question about any of this work, send me a message.
+
+# Recruiter brief
+Layout: brief
+Menu: none
+- 3.5+ years of professional experience, including 2.5 years in cybersecurity protecting access for two Fortune 500 companies.
+- Connects digital and physical risk, combining identity and cloud security skills with independent open-source research on threats to people, travel and business continuity.
+- Traces security issues from logs to root cause and works with developers and vendors to fix them.
+- Brings project leadership and client management experience to security work.
+
+
+# About
+Layout: about
+Menu: none
+Command: cat ~/profile.json
+I'm a security analyst with 3.5+ years of professional experience, including 2.5 years in cybersecurity at Wipro Technologies protecting access for two Fortune 500 companies.
+My daily work is identity: single sign-on, multi-factor authentication, access reviews and privileged accounts. I read the logs, find where an access request really failed, and work with developers and vendors until it is fixed.
+Outside client work I build security labs and write open-source intelligence assessments on threats to people, travel and business continuity. Earlier project and client management roles taught me to explain findings to people who don't work in security.
+
+## 3.5+
+years of professional experience
+
+## 4,000+
+access tickets handled in 15 months
+
+## 100+
+applications connected to single sign-on
+
+## 10,000+
+users with centralized account provisioning
+
+
+// The live simulation. Each ## is one attack wave (keep four, in this order).
+//   Tags: the MITRE ATT&CK number.  ### Labels  the callouts in the picture.
+//   ### Log  use ! for an alert and + for a response.
+# AI bot attack: live simulation
+Layout: siege
+Menu: simulation
+Command: ./simulate --attack ai-bots
+A swarm of AI bots attacks a company server in four waves. Watch each one get spotted and shut down.
+### Note
+This is a simulation with made-up data. It is based on my threat detection lab, where I wrote the detection rules, runbooks and automatic containment for these four attacks.
+
+## Brute force
+Tags: T1110
+Bots guess passwords thousands of times faster than a person.
+### Labels
+- Password guessing | One account, many sources
+### Log
+- sign-in failed  user=a.rao  203.0.113.24
+- sign-in failed  user=a.rao  198.51.100.7
+- ! RULE  Too many failures for one user
+- + Sources blocked
+- + Account protected, owner told
+### Detect
+Many failed sign-ins on one account
+### Contain
+Block the sources and protect the account
+
+## Stolen password
+Tags: T1078
+One password is correct, so the bot looks like a real employee.
+### Labels
+- Password accepted | Looks like a.rao
+- Not a.rao | New device, new location
+### Log
+- sign-in passed  user=a.rao
+- device=unknown  location=new
+- ! RULE  Right password, wrong device
+- + Session ended
+- + Password reset, MFA required
+### Detect
+A new device that this person never used
+### Contain
+End the session and reset the password
+
+## Impossible travel
+Tags: T1078.004
+The same user appears in two countries within minutes.
+### Labels
+- Same user | London, 09:00
+- Same user | Hyderabad, 09:06
+- Impossible | 7,700 km in 6 minutes
+### Log
+- sign-in passed  user=a.rao  London
+- sign-in passed  user=a.rao  Hyderabad
+- ! RULE  7,700 km in 6 minutes
+- + Both sessions ended
+- + Identity check sent to the owner
+### Detect
+Two sign-ins too far apart for any flight
+### Contain
+End both sessions and verify the person
+
+## Privilege escalation
+Tags: T1098.003
+The bot tries to turn a normal account into an administrator.
+### Labels
+- Climbing to admin | Role change requested
+- Not approved | No ticket for this change
+### Log
+- role change  user=a.rao  to=admin
+- approval ticket=none
+- ! RULE  Admin role without approval
+- + Admin role removed
+- + Account suspended for review
+### Detect
+An admin role added without approval
+### Contain
+Remove the role and suspend the account
+### End
+The server is safe. Each attack was detected, contained and logged for review.
+
+
+# Experience
+Layout: jobs
+Command: git log --stat
+
+## Project Engineer, Cybersecurity Analyst (IAM)
+Brief: Identity and access management for two Fortune 500 clients.
+Where: Wipro Technologies
+When: Jun 2024 – Present
+Identity and access work for two Fortune 500 clients: first single sign-on for a global logistics company, now governance and privileged access for a consumer electronics retailer.
+
+### Fortune 500 retailer: identity governance and privileged access
+Brief: Resolves 30+ L2 and L3 tickets per week, supported audits with 100+ access reviews, and protects privileged accounts in CyberArk.
+Tags: SailPoint IdentityIQ, Oracle Identity Manager, CyberArk, LDAP, SAML, ServiceNow
+When: Sep 2025 – Present
+- Resolve 30+ L2 and L3 tickets per week across SailPoint IdentityIQ and Oracle Identity Manager, working out whether a failure happened during account provisioning, LDAP authentication or SAML sign-on.
+- Manage the joiner, mover and leaver lifecycle: accounts created at hire, entitlements changed after transfers and access removed at departure.
+- Supported audits with 100+ access reviews by checking entitlements, completing access certifications and revoking outdated access.
+- Onboard privileged accounts into CyberArk safes and manage automated password rotation.
+- Helped configure connectors, provisioning workflows, roles and access policies when onboarding applications to SailPoint IdentityIQ.
+- Run daily platform health checks, support server patching and write runbooks for recurring issues. Track incidents and fixes with client teams in ServiceNow, BMC Remedy and Jira.
+
+### Fortune 500 logistics company: single sign-on and authentication
+Brief: Handled 4,000+ access tickets in 15 months, connected 100+ applications to single sign-on and centralized provisioning for 10,000+ users.
+Tags: Okta, SAML 2.0, OIDC, Active Directory, LDAP, Adaptive MFA
+When: Jun 2024 – Aug 2025
+- Handled 4,000+ access tickets in 15 months, including 2,500+ for SSO and MFA, by analyzing Okta System Log events for sign-on policy denials, rate limits and directory import failures.
+- Worked directly with developers to fix sign-on issues in OpenID Connect (OIDC) applications.
+- Connected 100+ enterprise applications to Okta single sign-on using SAML 2.0 and OIDC, and validated sign-on with application owners before rollout.
+- Integrated Active Directory and LDAP with Okta, centralizing provisioning and lifecycle management for 10,000+ users.
+- Verified 25+ SaaS integrations against the client's security requirements by coordinating testing with outside vendors.
+- Applied adaptive MFA, network restrictions and application sign-on policies. Used Okta Expression Language group rules to assign access by role and user attributes.
+
+### Wipro AI Wings
+- Supported the deployment and testing of internal AI solutions.
+
+## Client Experience Manager
+Brief: Automated client updates and progress reports.
+Tags: Microsoft 365, Power Automate, Slack
+Where: Zehaava
+When: Feb 2024 – May 2024
+- Automated client updates and progress reports using Microsoft 365, Power Automate and Slack.
+
+## Project Manager
+Brief: Led a team of 8–12 and met every scheduled milestone.
+Tags: Team leadership, Jira, Smartsheet
+Where: Zehaava
+When: Aug 2023 – Feb 2024
+- Led a team of 8–12 across three client projects and five internal initiatives.
+- Used Jira and Smartsheet to track assignments, and met every scheduled milestone.
+
+## Administrative Assistant
+Brief: Promoted to Project Manager within three months.
+Tags: Excel, Microsoft 365
+Where: Zehaava
+When: May 2023 – Aug 2023
+- Simplified reporting in Excel and Microsoft 365. Promoted to Project Manager within three months.
+
+## Independent security practice
+Brief: Website security testing, CTF challenges and open-source intelligence tools.
+Tags: Web security testing, CTF, OSINT, Windows
+Where: Self-directed
+When: Jun 2022 – May 2023
+- Built security skills through website security testing, capture-the-flag (CTF) challenges, open-source intelligence tools and dark web searches.
+- Diagnosed and repaired Windows faults, including blue screen errors, on my own machines.
+
+
+# Skills
+Layout: skills
+Command: cat skills.json
+Tags: Okta, SailPoint, CyberArk, Entra ID, Active Directory, LDAP, SAML 2.0, OIDC, OAuth 2.0, MFA, SSO, RBAC, AWS IAM, Google Cloud, Linux, Windows Server, Splunk, Sentinel, QRadar, Wireshark, Nessus, Burp Suite, MITRE ATT&CK, OSINT, Python, SQL, Java, Postman, ServiceNow, Jira, Travel risk, Zero Trust
+
+## Identity and access
+Okta Identity Engine, Universal Directory, Lifecycle Management, SailPoint IdentityIQ, Oracle Identity Manager, CyberArk PAM, Active Directory, LDAP, Microsoft Entra ID, SSO, adaptive MFA, RBAC, segregation of duties, joiner-mover-leaver, just-in-time provisioning
+
+## Federation and APIs
+SAML 2.0, OpenID Connect, OAuth 2.0, authorization servers, scopes and claims, Okta REST APIs, Postman
+
+## Security operations
+SIEM alert triage, log analysis, incident response and escalation, SOC workflows, runbooks, MITRE ATT&CK
+
+## Familiar with
+Splunk, Microsoft Sentinel, IBM QRadar, Wireshark, tcpdump, Nessus, Qualys, Burp Suite, Veracode, AppScan
+
+## Risk and intelligence
+Open-source intelligence, horizon scanning, geopolitical risk, travel risk, physical security threat assessment, structured analytic techniques, source grading, confidence levels, early-warning indicators, business continuity
+
+## Cloud and systems
+AWS IAM, Google Cloud IAM, Linux, Windows Server, Oracle WebLogic, Apache
+
+## Development and automation
+Java, Spring Boot, REST APIs, SQL, Oracle Database, Python (basic), Power Automate
+
+## Working tools
+ServiceNow, BMC Remedy, Jira, Smartsheet, Microsoft 365, Slack
+
+## Learning and exploring
+SailPoint Identity Security Cloud, SCIM, web services and JDBC connectors, Ping Identity, OneLogin, Cisco Duo, BeyondTrust, Oracle Access Manager
+
+
+# Security labs
+Layout: cards
+Menu: labs
+Command: ls -la ~/labs
+Personal labs, built to test how attacks and access failures look from the defender's side.
+
+## Identity threat detection and automated response
+Icon: shield
+Tags: SIEM, Runbooks, Auto-containment
+When: Jan 2024 – Jul 2024
+- Built SIEM rules for four scenarios: impossible travel, brute force, privilege escalation and compromised credentials.
+- Used changes in sign-in location to flag travel patterns that needed review.
+- Wrote an investigation runbook for each scenario and automated containment of the affected test accounts.
+
+## Multi-cloud security and Zero Trust
+Icon: cloud
+Tags: Entra ID, AWS IAM, Google Cloud IAM, RBAC
+When: Mar 2026 – Aug 2026
+- Configured federated sign-on across Microsoft Entra ID, AWS IAM and Google Cloud IAM.
+- Assigned role-based permissions to users and workload identities, and restricted privileged access.
+- Enabled audit logging in the cloud accounts.
+
+## Identity governance and privileged access
+Icon: key
+Tags: SailPoint, CyberArk, Entra ID, Active Directory
+When: Dec 2024 – Apr 2025
+- Integrated SailPoint, CyberArk and Microsoft Entra ID with Active Directory.
+- Tested account access and group membership during onboarding, role changes and departures.
+- Ran access reviews and segregation of duties checks to find where users could keep access they no longer needed.
+- Applied and tested MFA and Conditional Access policies.
+
+## Web application vulnerability assessment
+Icon: bug
+Tags: SQL injection, XSS, Reporting
+When: May 2021 – Jun 2021
+- Found SQL injection, cross-site scripting (XSS) and authentication weaknesses in a demo e-commerce application.
+- Documented the findings and recommended fixes in a remediation report.
+
+
+# Intelligence work
+Layout: cards
+Menu: intel
+Command: cat ~/intel/briefs
+Independent work samples built from public sources. The travel journey is simulated, not a real traveler's.
+
+## Gulf security and business continuity
+Icon: globe
+Tags: Scenario analysis, Source grading, Travel risk
+When: Dec 2026
+- Compared three scenarios over 90 days and judged, with moderate confidence, that travel disruption was likely.
+- Evaluated 12 public sources, including government travel advisories, aviation bulletins and carrier notices. Graded source reliability and information credibility separately and recorded gaps in coverage.
+- Distinguished a regional aviation warning from a confirmed route closure, and identified the route restrictions that would trigger a reassessment.
+- Flagged the missing itinerary and traveler roster as limits on any assessment of individual exposure.
+- Recommended route checks for essential travel and alternatives for discretionary trips, with a 30-day review of traveler contact rates and time from warning to action.
+
+## Dubai transit brief and early warning
+Icon: plane
+Tags: Early warning, Travel security
+When: Dec 2026
+- Wrote a one-page brief for a simulated India–Dubai–US journey.
+- Identified when a missed connection could change entry requirements, and what to verify before departure.
+- Set thresholds for five early-warning indicators.
+- Proposed that a travel security team locate affected travelers and review alternative routes when a booked flight is canceled.
+
+## Identity exposure and AI-assisted impersonation
+Icon: user
+Tags: MITRE ATT&CK, Impersonation risk
+When: Dec 2026
+- Examined how payroll data could support help desk impersonation or fraudulent payment changes.
+- Separated confirmed disclosures from unverified claims about misuse or attacker identity.
+- Mapped a possible account takeover to MITRE ATT&CK Valid Accounts (T1078).
+- Proposed independent verification of sensitive requests and a 30-day pilot linking external warnings to sign-in and privilege logs.
+
+
+# Live threat watch
+Layout: threats
+Menu: threats
+Command: curl cisa.gov/kev
+Security holes that attackers are known to be using right now, from the public catalog kept by CISA, the US cyber defense agency. This list loads live and is not my own research.
+
+
+# Certifications
+Layout: certs
+Menu: certs
+Command: cat certifications.yaml
+
+## Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)
+Where: Microsoft
+Tags: SC-500
+When: Nov 2026, valid to Nov 2027
+
+## AWS Certified Solutions Architect – Associate (SAA-C03)
+Where: Amazon Web Services
+Tags: SAA-C03
+When: Oct 2026, valid to Oct 2029
+
+## CompTIA Cybersecurity Analyst (CySA+)
+Where: CompTIA
+Tags: CySA+
+When: Sep 2025, valid to Sep 2028
+
+
+# Training and credentials
+Layout: badges
+Menu: none
+Command: ls ~/training
+
+// To add one: copy a ### block (three lines), paste it in the right group and change it.
+
+## Professional credentials
+
+### McKinsey.org Forward Program
+Where: McKinsey.org
+When: Dec 2026
+
+### AWS Partner: Technical Accredited
+Where: Amazon Web Services
+When: Aug 2026
+
+### Certified Partner Specialist: Gemini Enterprise Deployment
+Where: Google Cloud
+When: Valid to Jan 2027
+
+### Certified Partner Specialist: Gemini Enterprise Agent Development
+Where: Google Cloud
+When: Valid to Feb 2027
+
+### SailPoint Identity Security Professional
+Where: SailPoint
+When: Aug 2025
+
+### IBM Cybersecurity Analyst Professional Certificate
+Where: IBM, Coursera
+When: Feb 2023
+
+## Cybersecurity training
+
+### Hands-On Digital Forensics workshop
+Where: Incident artifact analysis
+When: Nov 2025
+
+### Penetration Testing, Incident Response and Forensics
+Where: IBM, Coursera
+When: Feb 2023
+
+### Cyber Threat Intelligence
+Where: IBM, Coursera
+When: Feb 2023
+
+### Cybersecurity Breach Case Studies
+Where: IBM, Coursera
+When: Feb 2023
+
+### Network Security and Database Vulnerabilities
+Where: IBM, Coursera
+When: Feb 2023
+
+### Introduction to Cybersecurity Tools and Cyber Attacks
+Where: IBM, Coursera
+When: Feb 2023
+
+### Cybersecurity Compliance Framework and System Administration
+Where: IBM, Coursera
+When: Feb 2023
+
+### Cybersecurity Roles, Processes and Operating System Security
+Where: IBM, Coursera
+When: Feb 2023
+
+### PCI DSS Compliance: The A-Z Information Security Course
+Where: Udemy
+When: 2021
+
+## Google Cloud skill badges
+
+### Deploy Gemini with Workspace Data Sources and Model Armor
+Where: Google Cloud
+When: Jul 2026
+
+### Govern Agent Access with Gemini platform
+Where: Google Cloud
+When: Jul 2026
+
+### Add Agents to Gemini
+Where: Google Cloud
+When: Jul 2026
+
+### Deploy an Agent with Agent Development Kit (ADK)
+Where: Google Cloud
+When: Aug 2026
+
+### Evaluate and Improve Agent Development Kit Agents
+Where: Google Cloud
+When: Aug 2026
+
+### Accelerate Development with Antigravity
+Where: Google Cloud
+When: Aug 2026
+
+## Systems and development
+
+### Red Hat System Administration I (RH124)
+Where: Red Hat
+When: Jan 2026
+
+### Red Hat System Administration II (RH134)
+Where: Red Hat
+When: Aug 2026
+
+### Red Hat Satellite 6 Administration (RH403)
+Where: Red Hat
+When: Aug 2026
+
+### Full Stack Java Developer
+Where: Centum and HCL Foundations
+When: Oct 2021 – Apr 2022
+
+
+# Education and achievements
+Layout: list
+Menu: education
+Command: cat education.md
+
+## Bachelor of Technology in Computer Science
+Where: Guru Nanak Institute of Technology, Hyderabad
+When: Jun 2018 – Jun 2022
+GPA 7.0
+
+## Enterprise IP Protection Framework
+Where: Zehaava
+White paper I wrote on how the company protects its intellectual property.
+
+## NASA Space Apps Challenge
+When: 2019
+5th place in India
+
+## National Cadet Corps, Air Wing
+When: 2013 – 2016
+Grade B certificate. Cadet training with exposure to Air Force site checks, security coordination, aircraft operations and radar systems.
+
+
+// ---------------------------------------------------------------
+// READY FOR LATER. To publish a detection rule you wrote and tested,
+// copy the lines below, take off the // marks and fill them in.
+//
+// # Detection rules
+// Layout: cards
+// Menu: rules
+// Command: ls ~/detections
+//
+// ## Name of the rule
+// When: Jan 2027
+// Icon: code
+// Tags: Splunk, Sigma
+// - What attack it catches
+// - How I tested it and what happened
+// - False positives I found and how I tuned them
+// Link: See the rule | https://github.com/tarunpasrija19/your-repository
