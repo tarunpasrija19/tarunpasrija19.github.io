@@ -214,35 +214,53 @@ When: Jun 2022 – May 2023
 # Skills
 Layout: skills
 Command: cat skills.json
-Tags: Okta, SailPoint, CyberArk, Entra ID, Active Directory, LDAP, SAML 2.0, OIDC, OAuth 2.0, MFA, SSO, RBAC, AWS IAM, Google Cloud, Linux, Windows Server, Splunk, Sentinel, QRadar, Wireshark, Nessus, Burp Suite, MITRE ATT&CK, OSINT, Python, SQL, Java, Postman, ServiceNow, Jira, Travel risk, Zero Trust
+Tags: Okta, Active Directory, AWS IAM, Azure, Entra ID, Gemini Enterprise, Identity Governance, Cloud Security, Google Cloud, CyberArk, SailPoint, SAML 2.0, OIDC, MFA, RBAC, Zero Trust, Model Armor, Antigravity, ADK, Defender for Cloud, AWS KMS, LDAP, OAuth 2.0, Splunk, Sentinel, KQL, OSINT, MITRE ATT&CK, Python, SQL, ServiceNow, Power Automate
+My day-to-day work is in identity operations. The cloud and AI sections distinguish personal labs, certification topics and Google Cloud training.
 
-## Identity and access operations
-Okta Identity Engine, Universal Directory, Lifecycle Management, SailPoint IdentityIQ, Oracle Identity Manager, CyberArk PAM, Active Directory, LDAP, Microsoft Entra ID, SSO, adaptive MFA, RBAC, segregation of duties, joiner-mover-leaver, just-in-time provisioning
+## Okta and Active Directory
+Okta Identity Engine, Universal Directory, Lifecycle Management, Active Directory integration, LDAP authentication, Directory import troubleshooting, Okta Expression Language, Group rules, Provisioning and deprovisioning
 
-## Federation and APIs
-SAML 2.0, OpenID Connect, OAuth 2.0, authorization servers, scopes and claims, Okta REST APIs, Postman
+## Identity governance and PAM
+SailPoint IdentityIQ, Oracle Identity Manager, CyberArk PAM, Privileged account onboarding, Password rotation, Joiner–mover–leaver workflows, Access reviews, Entitlement removal, RBAC, Segregation of duties
 
-## Security operations
-SIEM alert triage, log analysis, incident response and escalation, SOC workflows, runbooks, MITRE ATT&CK
+## Federation and sign-in security
+Single sign-on (SSO), SAML 2.0, OpenID Connect (OIDC), OAuth 2.0, Adaptive MFA, Network restrictions, Just-in-time provisioning, Authorization servers, Scopes and claims, Okta System Log analysis
 
-## Tools I am familiar with
+## Azure security · SC-500
+Microsoft Defender for Cloud, Cloud security posture management (CSPM), Azure Policy, Azure Key Vault, Managed identities, Azure RBAC, Network security groups, Private endpoints, Workload protection
+
+## AWS architecture · SAA-C03
+AWS IAM roles and policies, VPC design, Public and private subnets, Security groups, Network ACLs, S3 access controls, AWS KMS, Encryption at rest and in transit, Multi-AZ resilience, Disaster recovery
+
+## Multi-cloud Zero Trust · Lab
+Microsoft Entra ID, Conditional Access, AWS IAM, Google Cloud IAM, Federated SSO, Workload identities, Least privilege, Role change testing, Cloud audit logs
+
+## Gemini Enterprise · Training
+Gemini Enterprise deployment, Google Workspace data sources, Model Armor, Agent access governance, Agent integration, Gemini Enterprise agent development
+
+## AI development · Google Cloud badges
+Google Antigravity, Agent Development Kit (ADK), Agent deployment, Agent evaluation, Agent improvement, AI-assisted development
+
+## AI security · SC-500
+Microsoft Foundry, Agent security guardrails, AI workload protection, AI security posture monitoring, Data access controls for AI workloads
+
+## Security operations and detection
+SIEM alert triage, Log analysis, Incident response and escalation, Vulnerability management, MITRE ATT&CK, Investigation runbooks, Microsoft Sentinel and KQL (lab), Simulated account containment
+
+## Security tools · Familiarity
 Splunk, Microsoft Sentinel, IBM QRadar, Wireshark, tcpdump, Nessus, Qualys, Burp Suite, Veracode, AppScan
 
-## Independent risk and intelligence research
-Open-source intelligence, horizon scanning, geopolitical risk, travel risk, physical security threat assessment, structured analytic techniques, source grading, confidence levels, early-warning indicators, business continuity
+## Intelligence and risk · Research
+Open-source intelligence (OSINT), Credential exposure assessment, Source grading, Confidence levels, Horizon scanning, Geopolitical risk, Travel risk, Physical security assessment, Scenario analysis, Early-warning indicators, Business continuity
 
-## Cloud labs and systems
-AWS IAM, Google Cloud IAM, Linux, Windows Server, Oracle WebLogic, Apache
+## Development and systems
+Java, Spring Boot, REST APIs, Okta APIs, Postman, SQL, Oracle Database, Python (basic), Linux, Windows Server, Oracle WebLogic, Apache
 
-## Development and automation
-Java, Spring Boot, REST APIs, SQL, Oracle Database, Python (basic), Power Automate
+## Automation and delivery
+Power Automate, Microsoft 365, AI solution testing, ServiceNow, BMC Remedy, Jira, Smartsheet, Slack, Stakeholder reporting, Milestone tracking
 
-## Working tools
-ServiceNow, BMC Remedy, Jira, Smartsheet, Microsoft 365, Slack
-
-## Learning and exploring
-SailPoint Identity Security Cloud, SCIM, web services and JDBC connectors, Ping Identity, OneLogin, Cisco Duo, BeyondTrust, Oracle Access Manager
-
+## Exploring next
+SailPoint Identity Security Cloud, SCIM, Web services and JDBC connectors, Ping Identity, OneLogin, Cisco Duo, BeyondTrust, Oracle Access Manager, Non-human identity governance, AI agent permissions, Prompt injection defenses
 
 # Timeline
 Layout: list
