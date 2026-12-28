@@ -247,82 +247,82 @@ SailPoint Identity Security Cloud, SCIM, web services and JDBC connectors, Ping 
 Layout: cards
 Menu: labs
 Command: ls -la ~/labs
-Personal labs, built to test how attacks and access failures look from the defender's side.
-
-## Identity threat detection and automated response
-Icon: shield
-Tags: SIEM, Runbooks, Auto-containment
-When: Jan 2024 – Jul 2024
-- Built SIEM rules for four scenarios: impossible travel, brute force, privilege escalation and compromised credentials.
-- Used changes in sign-in location to flag travel patterns that needed review.
-- Wrote an investigation runbook for each scenario and automated containment of the affected test accounts.
-The December 2026 GitHub replay covers four identity scenarios and two logging controls. Containment runs on simulated targets.
-Link: View on GitHub | https://github.com/tarunpasrija19/threat-detection
-
-## Multi-cloud security and Zero Trust
-Icon: cloud
-Tags: Entra ID, AWS IAM, Google Cloud IAM, RBAC
-When: Mar 2026 – Aug 2026
-- Configured federated sign-on across Microsoft Entra ID, AWS IAM and Google Cloud IAM.
-- Assigned role-based permissions to users and workload identities, and restricted privileged access.
-- Enabled audit logging in the cloud accounts.
-The December 2026 GitHub lab models federated access and tests 15 decisions offline. It includes example configurations for three providers.
-Link: View on GitHub | https://github.com/tarunpasrija19/multi-cloud-zero-trust
+Four personal projects in identity and application security. Dates refer to the original labs. The December 2026 GitHub versions use synthetic data and include repeatable tests.
 
 ## Identity governance and privileged access
 Icon: key
-Tags: SailPoint, CyberArk, Entra ID, Active Directory
+Tags: SailPoint, CyberArk, Entra ID, Active Directory, SoD
 When: Dec 2024 – Apr 2025
-- Integrated SailPoint, CyberArk and Microsoft Entra ID with Active Directory.
-- Tested account access and group membership during onboarding, role changes and departures.
-- Ran access reviews and segregation of duties checks to find where users could keep access they no longer needed.
-- Applied and tested MFA and Conditional Access policies.
+A finance employee moves from creating payments to approving them. The review flags the conflict and defers approval until the old access is removed.
+- Integrated Active Directory with SailPoint, CyberArk and Microsoft Entra ID in a personal lab.
+- Tested onboarding, role changes and departures. Reviewed group memberships and conflicting permissions.
+- Checked MFA and Conditional Access for privileged access. The public Python model covers eight synthetic identities and ten tests.
+Link: View on GitHub | https://github.com/tarunpasrija19/identity-governance-pam
+
+## Cloud identity federation and Zero Trust
+Icon: cloud
+Tags: Entra ID, AWS IAM, Google Cloud IAM, RBAC
+When: Mar 2026 – Aug 2026
+Can an analyst read audit records without changing permissions or disabling logging? The offline model tests 15 access decisions across three providers.
+- Configured federated sign-on across Microsoft Entra ID, AWS and Google Cloud in a personal lab.
+- Assigned roles to users and workload identities, restricted privileged access and enabled audit logging.
+- The GitHub version includes sample policies, a report-only Conditional Access configuration and synthetic audit records.
+Link: View on GitHub | https://github.com/tarunpasrija19/multi-cloud-zero-trust
+
+## Identity threat detection and incident response
+Icon: shield
+Tags: SIEM, Sentinel, KQL, Incident response
+When: Jan 2024 – Jul 2024
+Four identity scenarios cover impossible travel, brute force, privilege escalation and compromised credentials. Two additional rules check logging integrity.
+- Used sign-in locations and time differences to flag suspicious travel for review.
+- Wrote investigation runbooks and automated containment of affected test accounts in the lab.
+- The GitHub version pairs Sentinel queries with a local SQL replay and reversible simulated responses.
+Link: View on GitHub | https://github.com/tarunpasrija19/threat-detection
 
 ## Web application vulnerability assessment
 Icon: bug
-Tags: SQL injection, XSS, Reporting
+Tags: SQL injection, XSS, Authentication, Remediation
 When: May 2021 – Jun 2021
-- Found SQL injection, cross-site scripting (XSS) and authentication weaknesses in a demo e-commerce application.
-- Documented the findings and recommended fixes in a remediation report.
+A demo store assessment translated three security findings into a remediation report. The public reconstruction includes nine regression tests.
+- Identified SQL injection, cross-site scripting and authentication weaknesses in a demo e-commerce application.
+- Documented fixes and acceptance criteria. The public examples check database queries, HTML output and receipt access using fictional customers.
+Link: View on GitHub | https://github.com/tarunpasrija19/web-app-security-review
 
 
 # Intelligence work
 Layout: cards
 Menu: intel
 Command: cat ~/intel/briefs
-Independent work samples built from public sources. The travel journey is simulated, not a real traveler's.
+Three work samples for decision-makers. The regional assessment and traveller brief share a source register. All journeys and employee cases are simulated.
 
 ## Gulf security and business continuity
 Icon: globe
 Tags: Scenario analysis, Source grading, Travel risk
 When: Dec 2026
-- Compared three scenarios over 90 days and judged, with moderate confidence, that travel disruption was likely.
-- Evaluated 12 public sources, including government travel advisories, aviation bulletins and carrier notices. Graded source reliability and information credibility separately and recorded gaps in coverage.
-- Distinguished a regional aviation warning from a confirmed route closure, and identified the route restrictions that would trigger a reassessment.
-- Flagged the missing itinerary and traveler roster as limits on any assessment of individual exposure.
-- Recommended route checks for essential travel and alternatives for discretionary trips, with a 30-day review of traveler contact rates and time from warning to action.
-The GitHub exercise compares three 90-day scenarios using 12 graded public references and 270 simulated daily decisions.
+Compared three scenarios over 90 days using 12 public references. A separate replay shows how different warning thresholds affect 270 daily decisions.
+- Assessed regional disruption, operating restrictions and recovery using aviation bulletins, government advisories and carrier notices.
+- Graded sources separately from individual claims. A regional warning alone does not establish that a booked route is closed.
+- Proposed alternatives for discretionary travel, route verification for essential trips and a 30-day review of response times.
 Link: View on GitHub | https://github.com/tarunpasrija19/gulf-travel-risk
 
 ## Dubai transit brief and early warning
 Icon: plane
 Tags: Early warning, Travel security
 When: Dec 2026
-- Wrote a one-page brief for a simulated India–Dubai–US journey.
-- Identified when a missed connection could change entry requirements, and what to verify before departure.
-- Set thresholds for five early-warning indicators.
-- Proposed that a travel security team locate affected travelers and review alternative routes when a booked flight is canceled.
-A simulated India–Dubai–US transit brief sets five escalation thresholds and assigns each response to an owner.
+A simulated India–Dubai–US transit brief assigns five escalation decisions to travel security, operations, identity and welfare teams.
+- Identified when a missed connection could change entry requirements and which documents and transfer arrangements to check.
+- Defined when to put a journey on hold, account for travellers and assess alternate routes. No individual booking or passenger roster was available.
 Link: Read brief on GitHub | https://github.com/tarunpasrija19/gulf-travel-risk/blob/main/transit-brief.md
 
 ## Identity exposure and AI-assisted impersonation
 Icon: user
-Tags: MITRE ATT&CK, Impersonation risk
+Tags: MITRE ATT&CK, Impersonation risk, Intelligence analysis
 When: Dec 2026
-- Examined how payroll data could support help desk impersonation or fraudulent payment changes.
-- Separated confirmed disclosures from unverified claims about misuse or attacker identity.
-- Mapped a possible account takeover to MITRE ATT&CK Valid Accounts (T1078).
-- Proposed independent verification of sensitive requests and a 30-day pilot linking external warnings to sign-in and privilege logs.
+Six fictional cases distinguish a reported data exposure, a disputed request and confirmed account misuse. Each case has a named review queue.
+- Assessed how payroll information could increase the credibility of a help desk or payment request. Considered legitimate recovery and administrative errors as alternatives.
+- Mapped confirmed valid-account misuse to MITRE ATT&CK T1078 and kept AI involvement unconfirmed without supporting evidence.
+- Proposed a 30-day pilot for independent verification and escalation, with measures for coverage and response time.
+Link: View on GitHub | https://github.com/tarunpasrija19/identity-impersonation-risk
 
 
 # Live threat watch
